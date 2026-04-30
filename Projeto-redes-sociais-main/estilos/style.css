@@ -1,0 +1,55 @@
+@charset "UTF-8";
+
+*{
+    margin: 0px;
+    padding:0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html, body{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+}
+body{
+    background:url('../imagens/fundo-madeira.jpg') no-repeat top center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+main{
+    height: 100vh;
+    position: relative;
+}
+section#telefone{
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /*para centralizar a imagem do telefone no centro, foi preciso colocar a função 'position: relative;' no main e a função 'position: absolute;' aqui nessa section. também foi necessário colocar as orientações 'top: 50%' e 'left: 50%'; isso fez com que a imagem ficasse para baixo e na direita (o navegador leva em conta o canto superior esquerdo). para resolver este problema, foi colocado a seguinte função: transform: translate(-50%, -50%)*/
+    background: url('../imagens/frame-iphone.png');
+    height: 627px;
+    width: 311px;
+
+}
+iframe#tela{
+    position: relative;
+    top: 80px;
+    left: 22px;
+    width: 269px;
+    height: 471px;
+}
+section#redes-sociais{
+    text-align: right;
+}
+section#redes-sociais img{
+    margin:10px;
+    margin-left: 20px;
+    width:50px;
+    height: 50px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.404);
+}
+section#redes-sociais img:hover{
+    border: 2px solid rgba(255, 255, 255, 0.637);
+    transform: translate(-3px1 -3px); /*este comando faz com que a imagem se movimente para cima e para a esquerda*/
+    box-shadow: 5px 5px 10 px rgba(0, 0, 0, 0.623);
+    transition: transform .3s, border 1s; /*este será o tempo para as orientações do  'transform'*/
+}
